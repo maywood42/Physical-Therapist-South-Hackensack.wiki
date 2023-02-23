@@ -27,10 +27,13 @@ After your manual Physical Therapist South Hackensack session, continue to engag
 Our Location:
 
 **[Maywood Physical Therapy](https://maywoodpt.com/)**
+
 119 E. Passaic Street Maywood, NJ 07607
 
 Phone / Fax : (201) 880-7787
+
 E: **[info@maywoodpt.com](mailto:info@maywoodpt.com)**
 
 Monday-Friday 8:00 am - 8:00 pm
+
 Saturday Call In For Availability!
